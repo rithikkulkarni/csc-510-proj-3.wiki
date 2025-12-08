@@ -80,6 +80,8 @@
 2. **Transactional emails cannot be disabled.**
 3. Toggle **Marketing Emails** on or off using the switch next to **“Marketing.”**
 
+<img width="1099" height="498" alt="image" src="https://github.com/user-attachments/assets/55dc7cbc-7def-475b-95a9-f272a12cea94" />
+
 ---
 
 ### Active Sessions
@@ -90,11 +92,15 @@
    - Select **“Revoke.”**
    > Note: You cannot revoke the session you are currently using.
 
+<img width="1089" height="510" alt="image" src="https://github.com/user-attachments/assets/a8e3174b-fb5f-40c5-8da6-b26407eb7f80" />
+
 ---
 
 ### Settings
 
 1. Click **“Sign Out”** on this page to sign out of your account.
+
+<img width="1089" height="514" alt="image" src="https://github.com/user-attachments/assets/38636c24-6589-482c-a18d-429c6fc1e0d5" />
 
 ---
 
@@ -102,6 +108,8 @@
 
 1. Select all allergens that apply to you.
 2. Click **“Save All”** to store your preferences.
+
+<img width="1099" height="494" alt="image" src="https://github.com/user-attachments/assets/a298f5a9-03db-4d24-89b8-836a4c95ff2d" />
 
 ---
 
@@ -111,8 +119,12 @@
 2. View and manage your favorite meals.
 3. Filter saved meals by category for quick access.
 
+<img width="1409" height="692" alt="image" src="https://github.com/user-attachments/assets/db9c12a0-445a-4f0a-987b-4132ea01668b" />
+
 ---
 
 ## Option 3: Sign Out
 
 1. Click **“Sign Out”** from the account dropdown to log out of your account.
+
+<img width="1086" height="469" alt="image" src="https://github.com/user-attachments/assets/2fd3e904-2266-4baa-a0c7-6abc24e42ce3" />
