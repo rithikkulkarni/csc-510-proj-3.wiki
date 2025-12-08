@@ -20,6 +20,8 @@
 2. On the left-hand side of the page, you will see a sidebar titled **“Account Settings”**.
 3. The sidebar lists all actions you can perform on your account.
 
+<img width="1105" height="554" alt="image" src="https://github.com/user-attachments/assets/b6b1cd8d-a5ef-4483-8e3f-26758b6bfb33" />
+
 ---
 
 ### My Profile
@@ -29,6 +31,10 @@
 2. Enter a new username of your choice.
 3. Click **“Save”** to apply your changes.
 4. Click **“Cancel”** to discard any changes.
+
+<img width="1097" height="551" alt="image" src="https://github.com/user-attachments/assets/e55b7c67-fc16-4417-a5c2-2abc455fab1c" />
+
+<img width="1077" height="115" alt="image" src="https://github.com/user-attachments/assets/1bdafe3a-bdd9-49b3-8f0f-a31f50382990" />
 
 #### Change Your Profile Image
 1. Find the **circle** next to **“Profile Image.”**
