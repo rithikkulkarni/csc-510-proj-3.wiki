@@ -1,4 +1,4 @@
-# [How To] Use Party Mode for Group Sessions on Mealslot
+# Use Party Mode for Group Sessions on Mealslot
 
 <img width="868" height="754" alt="image" src="https://github.com/user-attachments/assets/98f1adf0-37c3-4cbc-97d4-ad8bfc96cb6a" />
 
