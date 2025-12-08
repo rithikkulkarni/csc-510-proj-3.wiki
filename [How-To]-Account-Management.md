@@ -2,8 +2,8 @@
 
 ## Accessing Account Management
 
-1. Locate the **“Hi <your name>”** button at the top of the home screen.
-2. Click the **down arrow** next to **“Hi <your name>”** to open the account dropdown.
+1. Locate the **“Hi -your name-”** button at the top of the home screen.
+2. Click the **down arrow** next to **“Hi -your name-”** to open the account dropdown.
 3. You will see the following options:
    - **Account Settings**
    - **Saved Meals**
