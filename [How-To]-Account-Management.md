@@ -55,14 +55,22 @@
   2. Select **“Stop using for sign in”** or **“Remove.”**
   > Note: You cannot remove an email if it is the only email associated with your account.
 
+<img width="1098" height="499" alt="image" src="https://github.com/user-attachments/assets/01e78482-d6aa-4303-bf4e-ebd1178553df" />
+
 #### Set a Password
 1. Click **“Set Password.”**
 2. Enter your new password.
 3. Click **“Set Password”** to save or **“Cancel”** to discard changes.
 
+<img width="1095" height="524" alt="image" src="https://github.com/user-attachments/assets/98cedaab-a71e-4b50-ab1b-862186f86e68" />
+
+<img width="1098" height="281" alt="image" src="https://github.com/user-attachments/assets/cb443fa9-dab1-4a84-a527-bff4bd54ab44" />
+
 #### Enable Multi-Factor Authentication (MFA)
 1. Click **“Enable MFA.”**
 2. Follow the on-screen instructions to complete setup.
+
+<img width="1092" height="531" alt="image" src="https://github.com/user-attachments/assets/4dc681e2-f677-4a12-9d3b-ee12b4c4bf8e" />
 
 ---
 
