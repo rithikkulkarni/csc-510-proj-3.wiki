@@ -10,6 +10,8 @@
    - **Sign Out**
 4. Click the action you wish to perform.
 
+<img width="1065" height="502" alt="image" src="https://github.com/user-attachments/assets/c1d05288-3772-4042-a03c-04b8384ca1be" />
+
 ---
 
 ## Option 1: Account Settings
