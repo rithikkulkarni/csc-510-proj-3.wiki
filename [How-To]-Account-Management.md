@@ -41,6 +41,8 @@
 2. Hover over the circle until the **upload icon** appears.
 3. Click the upload icon and select a profile image from your device.
 
+<img width="1074" height="122" alt="image" src="https://github.com/user-attachments/assets/88903e55-18e9-4900-8a8a-2aaa5cade917" />
+
 ---
 
 ### Emails and Authentication
