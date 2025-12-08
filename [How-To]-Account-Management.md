@@ -1,1 +1,100 @@
-placeholder
+# How to Manage Your Account
+
+## Accessing Account Management
+
+1. Locate the **“Hi <your name>”** button at the top of the home screen.
+2. Click the **down arrow** next to **“Hi <your name>”** to open the account dropdown.
+3. You will see the following options:
+   - **Account Settings**
+   - **Saved Meals**
+   - **Sign Out**
+4. Click the action you wish to perform.
+
+---
+
+## Option 1: Account Settings
+
+1. Click **“Account Settings”** from the dropdown.
+2. On the left-hand side of the page, you will see a sidebar titled **“Account Settings”**.
+3. The sidebar lists all actions you can perform on your account.
+
+---
+
+### My Profile
+
+#### Change Your Username
+1. Click the **edit icon** next to your name.
+2. Enter a new username of your choice.
+3. Click **“Save”** to apply your changes.
+4. Click **“Cancel”** to discard any changes.
+
+#### Change Your Profile Image
+1. Find the **circle** next to **“Profile Image.”**
+2. Hover over the circle until the **upload icon** appears.
+3. Click the upload icon and select a profile image from your device.
+
+---
+
+### Emails and Authentication
+
+#### Add or Remove an Email
+- **Add an Email**
+  1. Click the **“Add Email”** button.
+- **Remove an Email**
+  1. Click the **three dots** next to the email.
+  2. Select **“Stop using for sign in”** or **“Remove.”**
+  > Note: You cannot remove an email if it is the only email associated with your account.
+
+#### Set a Password
+1. Click **“Set Password.”**
+2. Enter your new password.
+3. Click **“Set Password”** to save or **“Cancel”** to discard changes.
+
+#### Enable Multi-Factor Authentication (MFA)
+1. Click **“Enable MFA.”**
+2. Follow the on-screen instructions to complete setup.
+
+---
+
+### Notifications
+
+1. Choose which emails you would like to receive.
+2. **Transactional emails cannot be disabled.**
+3. Toggle **Marketing Emails** on or off using the switch next to **“Marketing.”**
+
+---
+
+### Active Sessions
+
+1. View all devices where you are currently logged in.
+2. To revoke a session:
+   - Click the **three dots** next to the session.
+   - Select **“Revoke.”**
+   > Note: You cannot revoke the session you are currently using.
+
+---
+
+### Settings
+
+1. Click **“Sign Out”** on this page to sign out of your account.
+
+---
+
+### Dietary Preferences
+
+1. Select all allergens that apply to you.
+2. Click **“Save All”** to store your preferences.
+
+---
+
+## Option 2: Saved Meals
+
+1. Click **“Saved Meals”** from the account dropdown.
+2. View and manage your favorite meals.
+3. Filter saved meals by category for quick access.
+
+---
+
+## Option 3: Sign Out
+
+1. Click **“Sign Out”** from the account dropdown to log out of your account.
